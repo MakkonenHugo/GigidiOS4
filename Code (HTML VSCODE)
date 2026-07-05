@@ -7,15 +7,15 @@
     <title>HugeliOS</title>
 </head>
 
-<body>
+<body style="font-family: Noto sans-serif">
     <h1>Welcome to HugeliOS</h1>
 
     <p>Hello its nice to see a visitor!</p>
     <p style="color: purple">This text is purple, isnt that cool?Fun fact, Hugos favorite colour is purple.</p>
 
-    <img src="9f2dce383ee3ea95b80a61d5b1a485d6.webp" alt="HugeliOS-kuva" width="300">
+    <img src="9f2dce383ee3ea95b80a61d5b1a485d6.webp" alt="HugeliOS-kuva" width="250">
 
-    <p>Tämä koodi on Hugon ensimmäinen kunnon HTML-koodi.</p>
+    <p>Tämä koodi on Hugon ensimmäinen kunnon HTML-koodi ja tuo ankka yläpuolella on söpö.</p>
 
     <p>
         <a href="https://www.youtube.com" target="_blank">
